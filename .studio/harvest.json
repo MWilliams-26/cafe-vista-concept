@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "ownership": "studio",
+  "reuse": "allowed",
+  "restrictedPaths": ["public/assets", "public/index.html", "public/notes.html", "public/404.html", "public/robots.txt", "public/script.js", "assets", "src/assets", "docs", "README.md", "RESEARCH.md", "data", "content", "branding", "logos", "photos", "menus", "bookings", "customers", "uploads", "exports", "backups", "credentials", "private"]
+}
